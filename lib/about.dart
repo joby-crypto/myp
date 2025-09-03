@@ -8,7 +8,7 @@ class ScreenOne extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text(
-          "About Page",
+          "About Myself",
           style: TextStyle(fontWeight: FontWeight.bold),
         ),
         centerTitle: true,
@@ -20,7 +20,7 @@ class ScreenOne extends StatelessWidget {
             const Padding(
               padding: EdgeInsets.all(16.0),
               child: Text(
-                "This is the About Page.\n\nLorem Ipsum is simply dummy text of the printing and typesetting industry.",
+                "My name is Jobin Joseph.\nI'm currently doing btech in computer engineering.\nSt.Thomas college of engineering and technology\nkozhuvallor,chenganoor",
                 textAlign: TextAlign.center,
                 style: TextStyle(fontSize: 16),
               ),
