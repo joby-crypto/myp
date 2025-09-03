@@ -10,7 +10,7 @@ class HomePage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text(
-          "My Data",
+          "My Profile",
           style: TextStyle(fontWeight: FontWeight.bold),
         ),
         centerTitle: true,
@@ -34,7 +34,7 @@ class HomePage extends StatelessWidget {
                 child: const CircleAvatar(
                   radius: 80,
                   backgroundImage: NetworkImage(
-                    "https://picsum.photos/200", // replace with your image URL
+                    "https://thfvnext.bing.com/th/id/OIP.xvHRLFlL__uZvOFgGRhnRQHaJv?w=143&h=187&c=7&r=0&o=7&cb=thfvnext&dpr=1.3&pid=1.7&rm=3", // replace with your image URL
                   ),
                   backgroundColor: Colors.transparent,
                 ),
@@ -42,10 +42,8 @@ class HomePage extends StatelessWidget {
 
               const SizedBox(height: 40), // space below circle
 
-              // About button
-              ElevatedButton.icon(
-                icon: const Icon(Icons.info),
-                label: const Text("About"),
+              // About button (no icon)
+              ElevatedButton(
                 style: ElevatedButton.styleFrom(
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(20),
@@ -59,14 +57,13 @@ class HomePage extends StatelessWidget {
                     MaterialPageRoute(builder: (context) => const ScreenOne()),
                   );
                 },
+                child: const Text("About"),
               ),
 
               const SizedBox(height: 12),
 
-              // Contact button
-              ElevatedButton.icon(
-                icon: const Icon(Icons.contact_mail),
-                label: const Text("Contact"),
+              // Contact button (no icon)
+              ElevatedButton(
                 style: ElevatedButton.styleFrom(
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(20),
@@ -80,6 +77,7 @@ class HomePage extends StatelessWidget {
                     MaterialPageRoute(builder: (context) => const ContactPage()),
                   );
                 },
+                child: const Text("Contact"),
               ),
             ],
           ),
