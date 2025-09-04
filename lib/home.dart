@@ -33,16 +33,38 @@ class HomePage extends StatelessWidget {
                 ),
                 child: const CircleAvatar(
                   radius: 80,
-                  backgroundImage: NetworkImage(
-                    "https://thfvnext.bing.com/th/id/OIP.xvHRLFlL__uZvOFgGRhnRQHaJv?w=143&h=187&c=7&r=0&o=7&cb=thfvnext&dpr=1.3&pid=1.7&rm=3", // replace with your image URL
+                  backgroundImage: AssetImage(
+                    "assets/jobin.jpeg", // <-- your local asset image
                   ),
                   backgroundColor: Colors.transparent,
                 ),
               ),
 
-              const SizedBox(height: 40), // space below circle
+              const SizedBox(height: 20),
 
-              // About button (no icon)
+              // Name Text
+              const Text(
+                "JOBIN JOSEPH",
+                style: TextStyle(
+                  fontSize: 20,
+                  fontWeight: FontWeight.bold,
+                  letterSpacing: 2,
+                ),
+              ),
+
+              const SizedBox(height: 20),
+
+              // Divider bar
+              const Divider(
+                color: Colors.black,
+                thickness: 2,
+                indent: 40,
+                endIndent: 40,
+              ),
+
+              const SizedBox(height: 20),
+
+              // About button
               ElevatedButton(
                 style: ElevatedButton.styleFrom(
                   shape: RoundedRectangleBorder(
@@ -57,12 +79,12 @@ class HomePage extends StatelessWidget {
                     MaterialPageRoute(builder: (context) => const ScreenOne()),
                   );
                 },
-                child: const Text("About"),
+                child: const Text("About Myself"),
               ),
 
               const SizedBox(height: 12),
 
-              // Contact button (no icon)
+              // Contact button
               ElevatedButton(
                 style: ElevatedButton.styleFrom(
                   shape: RoundedRectangleBorder(
@@ -77,7 +99,7 @@ class HomePage extends StatelessWidget {
                     MaterialPageRoute(builder: (context) => const ContactPage()),
                   );
                 },
-                child: const Text("Contact"),
+                child: const Text("Contact Details"),
               ),
             ],
           ),
